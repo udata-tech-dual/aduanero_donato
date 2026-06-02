@@ -1,0 +1,435 @@
+{
+  "version": "1.0",
+  "fecha_actualizacion": "2026-06-02",
+  "descripcion": "Mapeo de fracciones arancelarias a NOMs, permisos previos, padrones sectoriales y regulaciones no arancelarias aplicables. Cubre los casos demo prioritarios de Aduanero para feria.",
+  "fuente": "Generado por IA basado en regulación mexicana vigente. Catálogo SINEC, criterios ANAM, Acuerdo de NOMs aplicables a importación.",
+  "advertencia": "Información de referencia. Cada NOM debe verificarse contra el catálogo SINEC (sinec.gob.mx) y cada permiso contra la Ventanilla Única de Comercio Exterior (ventanillaunica.gob.mx) antes de uso productivo.",
+  "mapeo": {
+    "8471.30.01": {
+      "descripcion_fraccion": "Máquinas automáticas para tratamiento o procesamiento de datos, portátiles, de peso inferior o igual a 10 kg (laptops)",
+      "noms": [
+        {
+          "numero": "NOM-019-SCFI-1998",
+          "descripcion": "Seguridad de equipos de procesamiento de datos",
+          "obligatoria": true,
+          "tipo": "seguridad",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-024-SCFI-2013",
+          "descripcion": "Información comercial para empaques y envases de productos de tecnología de la información",
+          "obligatoria": true,
+          "tipo": "comercial",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-003-SCFI-2014",
+          "descripcion": "Productos eléctricos — especificaciones de seguridad",
+          "obligatoria": true,
+          "tipo": "seguridad eléctrica",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [],
+      "padrones_sectoriales": [],
+      "regulaciones_no_arancelarias": [
+        {
+          "tipo": "Aviso automático de importación",
+          "descripcion": "Registro de importación ante la SE para bienes de cómputo en determinados supuestos"
+        }
+      ],
+      "arancel_general": "0%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "Fracción de alto volumen comercial. Error común: omitir la NOM-024 en etiquetado del empaque. Verificar que el adaptador de corriente incluido también cumpla NOM-003."
+    },
+    "8517.13.01": {
+      "descripcion_fraccion": "Teléfonos inteligentes (smartphones) para redes celulares u otras redes inalámbricas",
+      "noms": [
+        {
+          "numero": "NOM-208-SCFI-2016",
+          "descripcion": "Equipos de telecomunicaciones — compatibilidad electromagnética",
+          "obligatoria": true,
+          "tipo": "telecomunicaciones",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-024-SCFI-2013",
+          "descripcion": "Información comercial para empaques de equipos de tecnología",
+          "obligatoria": true,
+          "tipo": "comercial",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-003-SCFI-2014",
+          "descripcion": "Seguridad eléctrica para productos de consumo",
+          "obligatoria": true,
+          "tipo": "seguridad eléctrica",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [
+        {
+          "autoridad": "IFT",
+          "tipo": "homologación",
+          "descripcion": "Certificado de homologación IFT obligatorio para equipos que utilizan espectro radioeléctrico en México"
+        }
+      ],
+      "padrones_sectoriales": [],
+      "regulaciones_no_arancelarias": [],
+      "arancel_general": "0%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "La homologación IFT es el requisito más crítico y frecuentemente omitido. Los equipos deben estar registrados en el SIHO del IFT antes del despacho aduanero. Importaciones paralelas o grises tienen alto riesgo de embargo."
+    },
+    "8708.30.03": {
+      "descripcion_fraccion": "Frenos y servofrenos, sus partes y piezas para vehículos automóviles",
+      "noms": [
+        {
+          "numero": "NOM-116-SCT2-2014",
+          "descripcion": "Especificaciones de seguridad para sistemas de frenos en vehículos automotores",
+          "obligatoria": true,
+          "tipo": "seguridad",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-041-SEMARNAT-2015",
+          "descripcion": "Emisiones de gases contaminantes de vehículos automotores en circulación — verificación en taller (referencia indirecta para refacciones de sistema de frenos)",
+          "obligatoria": false,
+          "tipo": "ambiental",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [],
+      "padrones_sectoriales": [
+        {
+          "nombre": "Padrón Sectorial Automotriz",
+          "obligatorio": true,
+          "descripcion": "Registro obligatorio ante la SE para importadores de partes y componentes automotrices"
+        }
+      ],
+      "regulaciones_no_arancelarias": [],
+      "arancel_general": "5%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "La inscripción al Padrón Sectorial Automotriz es condición previa al despacho. Error común: importar sin el padrón vigente y enfrentar embargo en aduana. Verificar que las marcas en piezas correspondan exactamente a lo declarado en el pedimento."
+    },
+    "8708.21.01": {
+      "descripcion_fraccion": "Cinturones de seguridad para vehículos automóviles",
+      "noms": [
+        {
+          "numero": "NOM-015-SCT2-2011",
+          "descripcion": "Sistemas de retención para ocupantes de vehículos — cinturones de seguridad",
+          "obligatoria": true,
+          "tipo": "seguridad",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [],
+      "padrones_sectoriales": [
+        {
+          "nombre": "Padrón Sectorial Automotriz",
+          "obligatorio": true,
+          "descripcion": "Registro ante la SE para importadores de partes automotrices de seguridad"
+        }
+      ],
+      "regulaciones_no_arancelarias": [],
+      "arancel_general": "5%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "Componente de seguridad crítico sujeto a verificación de certificación de origen. Los cinturones deben llevar marcado permanente del fabricante y año de fabricación visibles."
+    },
+    "3304.10.01": {
+      "descripcion_fraccion": "Preparaciones para el maquillaje de los labios (labiales, brillos, etc.)",
+      "noms": [
+        {
+          "numero": "NOM-141-SSA1/SCFI-2012",
+          "descripcion": "Productos cosméticos — etiquetado y buenas prácticas de fabricación",
+          "obligatoria": true,
+          "tipo": "sanitaria",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [
+        {
+          "autoridad": "COFEPRIS",
+          "tipo": "Aviso de importación de cosméticos",
+          "descripcion": "Aviso previo ante COFEPRIS obligatorio para cada lote de cosmético importado; el importador debe estar registrado como responsable sanitario"
+        }
+      ],
+      "padrones_sectoriales": [],
+      "regulaciones_no_arancelarias": [
+        {
+          "tipo": "Responsable sanitario",
+          "descripcion": "El importador debe contar con responsable sanitario acreditado ante COFEPRIS"
+        }
+      ],
+      "arancel_general": "15%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "Los cosméticos con colorantes deben incluir la lista INCI completa en etiqueta. COFEPRIS puede solicitar análisis de laboratorio en frontera para lotes nuevos o proveedores no registrados. Verificar lista de ingredientes prohibidos actualizada."
+    },
+    "3304.99.99": {
+      "descripcion_fraccion": "Las demás preparaciones de belleza, maquillaje y cuidado de la piel (cremas, serums, etc.)",
+      "noms": [
+        {
+          "numero": "NOM-141-SSA1/SCFI-2012",
+          "descripcion": "Productos cosméticos — etiquetado, información sanitaria y buenas prácticas",
+          "obligatoria": true,
+          "tipo": "sanitaria",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [
+        {
+          "autoridad": "COFEPRIS",
+          "tipo": "Aviso de importación de cosméticos",
+          "descripcion": "Aviso previo de importación por lote ante COFEPRIS; responsable sanitario requerido"
+        }
+      ],
+      "padrones_sectoriales": [],
+      "regulaciones_no_arancelarias": [],
+      "arancel_general": "15%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "Fracción residual con alta variedad de productos. Determinar correctamente la subposición del producto para evitar errores de clasificación. Productos con protector solar (SPF) pueden requerir registro de medicamento en lugar de aviso cosmético — revisar con COFEPRIS."
+    },
+    "2106.90.07": {
+      "descripcion_fraccion": "Preparaciones alimenticias no expresadas ni comprendidas en otra parte (suplementos alimenticios, bebidas en polvo, etc.)",
+      "noms": [
+        {
+          "numero": "NOM-051-SCFI/SSA1-2010",
+          "descripcion": "Especificaciones generales de etiquetado para alimentos y bebidas no alcohólicas preenvasados",
+          "obligatoria": true,
+          "tipo": "sanitaria/comercial",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-086-SSA1-1994",
+          "descripcion": "Bienes y servicios — alimentos y bebidas no alcohólicas con modificaciones en su composición (light/diet)",
+          "obligatoria": false,
+          "tipo": "sanitaria",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [
+        {
+          "autoridad": "COFEPRIS",
+          "tipo": "Registro sanitario o aviso de importación",
+          "descripcion": "Según el tipo de producto: suplementos alimenticios requieren registro sanitario; alimentos procesados genéricos requieren aviso de importación"
+        },
+        {
+          "autoridad": "SADER/SENASICA",
+          "tipo": "Certificado zoosanitario o fitosanitario",
+          "descripcion": "Requerido si el producto contiene ingredientes de origen animal o vegetal no procesados que puedan representar riesgo fitosanitario"
+        }
+      ],
+      "padrones_sectoriales": [],
+      "regulaciones_no_arancelarias": [
+        {
+          "tipo": "Etiquetado frontal de advertencia",
+          "descripcion": "Obligatorio conforme a NOM-051 modificación 2020: sellos de advertencia para contenido excesivo de calorías, azúcares, grasas saturadas, grasas trans y sodio"
+        }
+      ],
+      "arancel_general": "20%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "Fracción de alta vigilancia por COFEPRIS. Los sellos de advertencia NOM-051 son obligatorios y su ausencia puede causar embargo. Suplementos alimenticios con vitaminas, minerales o extractos botánicos requieren registro sanitario específico previo a importación."
+    },
+    "6110.20.01": {
+      "descripcion_fraccion": "Suéteres, jerseys, pulóveres y artículos similares de punto, de algodón",
+      "noms": [
+        {
+          "numero": "NOM-004-SE-2021",
+          "descripcion": "Productos textiles — información comercial en etiqueta, incluyendo porcentajes de fibras",
+          "obligatoria": true,
+          "tipo": "comercial",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [],
+      "padrones_sectoriales": [
+        {
+          "nombre": "Padrón Sectorial de la Industria Textil y de la Confección",
+          "obligatorio": true,
+          "descripcion": "Registro obligatorio ante la SE para importadores de prendas de vestir y artículos textiles"
+        }
+      ],
+      "regulaciones_no_arancelarias": [
+        {
+          "tipo": "Cuotas compensatorias",
+          "descripcion": "Posibles cuotas compensatorias antidumping vigentes para prendas de algodón originarias de China — verificar resoluciones SE vigentes"
+        }
+      ],
+      "arancel_general": "30%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "El etiquetado NOM-004 debe estar en español y en la prenda de forma permanente. Importaciones de China frecuentemente sujetas a cuotas compensatorias. El Padrón Textil tiene renovación anual y es de los más revisados por la aduana."
+    },
+    "6402.99.99": {
+      "descripcion_fraccion": "Los demás calzados con suela y parte superior de caucho o plástico",
+      "noms": [
+        {
+          "numero": "NOM-113-STPS-2009",
+          "descripcion": "Calzado de protección — especificaciones y métodos de prueba (aplica a calzado de seguridad industrial)",
+          "obligatoria": false,
+          "tipo": "seguridad laboral",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-070-SCFI-2016",
+          "descripcion": "Calzado — especificaciones de información comercial (etiquetado)",
+          "obligatoria": true,
+          "tipo": "comercial",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [],
+      "padrones_sectoriales": [
+        {
+          "nombre": "Padrón Sectorial de Calzado",
+          "obligatorio": true,
+          "descripcion": "Registro obligatorio ante la SE para importadores de calzado de cualquier tipo"
+        }
+      ],
+      "regulaciones_no_arancelarias": [
+        {
+          "tipo": "Cuotas compensatorias",
+          "descripcion": "Cuotas compensatorias antidumping vigentes para calzado originario de China — verificar tarifas específicas en resoluciones SE"
+        }
+      ],
+      "arancel_general": "25%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "Uno de los sectores con mayor número de operativos de verificación en aduana. El Padrón de Calzado es un requisito estricto; importar sin él puede resultar en embargo definitivo. Las cuotas compensatorias contra China pueden elevar el costo de importación significativamente."
+    },
+    "3003.90.99": {
+      "descripcion_fraccion": "Los demás medicamentos para uso humano (mezclas de sustancias no comprendidas en otra parte)",
+      "noms": [
+        {
+          "numero": "NOM-072-SSA1-2012",
+          "descripcion": "Etiquetado de medicamentos y de remedios herbolarios",
+          "obligatoria": true,
+          "tipo": "sanitaria",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-059-SSA1-2015",
+          "descripcion": "Buenas prácticas de fabricación de medicamentos",
+          "obligatoria": true,
+          "tipo": "sanitaria",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-241-SSA1-2012",
+          "descripcion": "Buenas prácticas de fabricación para establecimientos dedicados a la fabricación de dispositivos médicos",
+          "obligatoria": false,
+          "tipo": "sanitaria",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [
+        {
+          "autoridad": "COFEPRIS",
+          "tipo": "Registro sanitario de medicamento",
+          "descripcion": "Registro sanitario previo obligatorio ante COFEPRIS; sin él no se permite la importación bajo ninguna circunstancia"
+        },
+        {
+          "autoridad": "COFEPRIS",
+          "tipo": "Licencia sanitaria del importador",
+          "descripcion": "El establecimiento importador debe contar con licencia sanitaria de almacén de depósito y distribución de medicamentos"
+        }
+      ],
+      "padrones_sectoriales": [],
+      "regulaciones_no_arancelarias": [
+        {
+          "tipo": "Cadena de frío / condiciones de transporte",
+          "descripcion": "Algunos medicamentos requieren certificación de condiciones de almacenamiento y transporte (cadena de frío verificable)"
+        }
+      ],
+      "arancel_general": "exento",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "Sector de máxima regulación sanitaria. El registro sanitario puede tardar meses en obtenerse. Las importaciones urgentes o de emergencia tienen procedimientos especiales ante COFEPRIS. Cualquier error en registro o etiquetado puede resultar en decomiso y sanciones al responsable sanitario."
+    },
+    "8703.23.01": {
+      "descripcion_fraccion": "Automóviles de turismo con motor de émbolo alternativo de encendido por chispa, de cilindrada superior a 1,500 cm³ pero inferior o igual a 3,000 cm³",
+      "noms": [
+        {
+          "numero": "NOM-041-SEMARNAT-2015",
+          "descripcion": "Vehículos automotores en circulación — límites máximos permisibles de emisiones de gases contaminantes",
+          "obligatoria": true,
+          "tipo": "ambiental",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-044-SEMARNAT-2017",
+          "descripcion": "Vehículos automotores nuevos — límites de emisiones contaminantes provenientes del escape (diesel y gasolina)",
+          "obligatoria": true,
+          "tipo": "ambiental",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-194-SCFI-2015",
+          "descripcion": "Vehículos automotores nuevos — especificaciones de seguridad y métodos de prueba",
+          "obligatoria": true,
+          "tipo": "seguridad",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [
+        {
+          "autoridad": "SE",
+          "tipo": "Permiso previo de importación",
+          "descripcion": "Permiso previo de la Secretaría de Economía para importación de vehículos nuevos fuera de los cupos o condiciones del T-MEC"
+        }
+      ],
+      "padrones_sectoriales": [
+        {
+          "nombre": "Padrón Sectorial Automotriz",
+          "obligatorio": true,
+          "descripcion": "Registro ante la SE indispensable para importadores de vehículos automotores"
+        }
+      ],
+      "regulaciones_no_arancelarias": [
+        {
+          "tipo": "Verificación vehicular",
+          "descripcion": "Los vehículos importados deben cumplir con los programas de verificación vehicular locales aplicables al estado de destino"
+        }
+      ],
+      "arancel_general": "20%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "La importación de vehículos usados está muy restringida y aplica régimen diferente. Para vehículos nuevos, verificar que el número de identificación vehicular (NIV/VIN) sea legible y corresponda con la documentación. El T-MEC exige porcentaje de contenido regional específico para exención arancelaria."
+    },
+    "2204.21.01": {
+      "descripcion_fraccion": "Vinos de uva frescos, incluido el vino enriquecido con alcohol, en envases de capacidad inferior o igual a 2 litros",
+      "noms": [
+        {
+          "numero": "NOM-051-SCFI/SSA1-2010",
+          "descripcion": "Etiquetado general para alimentos y bebidas no alcohólicas preenvasados (aplica para información nutricional adicional)",
+          "obligatoria": true,
+          "tipo": "comercial/sanitaria",
+          "vigencia": "vigente"
+        },
+        {
+          "numero": "NOM-142-SSA1/SCFI-2014",
+          "descripcion": "Bebidas alcohólicas — especificaciones sanitarias y comerciales, etiquetado sanitario y comercial",
+          "obligatoria": true,
+          "tipo": "sanitaria/comercial",
+          "vigencia": "vigente"
+        }
+      ],
+      "permisos_previos": [
+        {
+          "autoridad": "COFEPRIS",
+          "tipo": "Registro sanitario de bebida alcohólica",
+          "descripcion": "Registro sanitario ante COFEPRIS obligatorio para cada producto (vino) que se importa comercialmente"
+        }
+      ],
+      "padrones_sectoriales": [],
+      "regulaciones_no_arancelarias": [
+        {
+          "tipo": "Leyenda de advertencia",
+          "descripcion": "Etiqueta debe incluir leyendas obligatorias: 'El abuso en el consumo de este producto es nocivo para la salud' y 'Prohibida su venta a menores de edad'"
+        },
+        {
+          "tipo": "Verificación de contenido alcohólico",
+          "descripcion": "COFEPRIS puede solicitar análisis de laboratorio para verificar grado alcohólico declarado"
+        }
+      ],
+      "arancel_general": "20%",
+      "trato_tmec": "exento con regla de origen",
+      "observaciones": "La NOM-142 exige etiquetado detallado en español incluyendo país de origen, grado alcohólico, contenido neto, nombre o razón social del importador y leyendas de advertencia. El registro sanitario de COFEPRIS es por marca y presentación. Vinos de denominación de origen requieren verificación de certificado de denominación del país exportador."
+    }
+  }
+}
